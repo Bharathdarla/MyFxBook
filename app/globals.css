@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #0f1419;
+  color: #ffffff;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f1419;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1f2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3142;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4152;
+}
+
+/* Selection color */
+::selection {
+  background-color: #0066ff;
+  color: #ffffff;
+}
+
+/* Form inputs */
+input,
+textarea,
+select {
+  background-color: #1a1f2e;
+  color: #ffffff;
+  border: 1px solid #2a3142;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #0066ff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+}
+
+/* Buttons */
+button {
+  transition: all 0.2s ease;
+}
+
+/* Links */
+a {
+  color: #0066ff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #0052cc;
+}
